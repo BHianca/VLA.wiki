@@ -1,0 +1,18 @@
+1. Open CASA and cd into the directory with the dirty image you have produced and open the viewer()
+![fig48](https://github.com/Cosentino-Troja/AstroTrans/blob/master/Wiki/Slide48.png)
+
+2. We need to select the dirty image raster from the previous steps
+![fig49](https://github.com/Cosentino-Troja/AstroTrans/blob/master/Wiki/Slide49.png)
+
+3. Going to have to really zoom in on areas where there are side-lobe artifacts. Those radiating features from bright sources are what we want to eliminate, so in order to do so we need to tell clean() what is real emission and what to ignore in our FOV.
+![fig50](https://github.com/Cosentino-Troja/AstroTrans/blob/master/Wiki/Slide50.png)
+
+4. This double lobed radio galaxy like feature is a good place to start in the upper right. Zoom in even more so that we can just see the emission from a small concentrated source.
+![fig51](https://github.com/Cosentino-Troja/AstroTrans/blob/master/Wiki/Slide51.png)
+
+5. When you are zoomed in like this, we are going to draw a polygon around the real source emission. Use the draw polygon region tool around.
+![fig52](https://github.com/Cosentino-Troja/AstroTrans/blob/master/Wiki/Slide52.png)
+
+![fig53](https://github.com/Cosentino-Troja/AstroTrans/blob/master/Wiki/Slide53.png)
+
+![fig54](https://github.com/Cosentino-Troja/AstroTrans/blob/master/Wiki/Slide54.png)
