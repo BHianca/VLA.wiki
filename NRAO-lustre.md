@@ -19,17 +19,17 @@ Please let us know if you have any problems or questions regarding this new acco
 A lot of this information in more general forms is found here https://info.nrao.edu/computing/guide/cluster-processing/appendix/accessing-the-nmpost-cluster-with-vnc
 
 2. In order to log in, you need to access a terminal to ssh into the cluster and acquire a node.
-![fig43](https://github.com/Cosentino-Troja/AstroTrans/blob/master/Wiki/Slide43.png)
+![fig43](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide43.png)
 
 Once you requested a node, wait for an email with the node number assigned to the account and then directly log into that. It is important to not remain in the master node.
-![fig44](https://github.com/Cosentino-Troja/AstroTrans/blob/master/Wiki/Slide44.png)
+![fig44](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide44.png)
 We can start the vncserver now that we are in our own dedicated node where we will access a desktop to use CASA and perform other remote processing tasks. Once in the vncserver, leave that terminal tab open.
-![fig45](https://github.com/Cosentino-Troja/AstroTrans/blob/master/Wiki/Slide45.png)
+![fig45](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide45.png)
 
 3. Open a new terminal tab and put the command ssh -L 5902:nmpost028:5902 nm-6571@ssh.aoc.nrao.edu into TAB2. Leave these tabs open when accessing the remote desktop.
-![fig46](https://github.com/Cosentino-Troja/AstroTrans/blob/master/Wiki/Slide46.png)
+![fig46](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide46.png)
 
 4. The final step is on a mac to go to the finder, connect to server, and put in place the ID from above and login to the desktop. 
-![fig47](https://github.com/Cosentino-Troja/AstroTrans/blob/master/Wiki/Slide47.png)
+![fig47](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide47.png)
 
 You will need to manually kill the vnc server process to free the port with vncserver -kill :2, it is important to do this so the port assignments dont increase indefinitely. 
