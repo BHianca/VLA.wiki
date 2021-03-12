@@ -1,7 +1,6 @@
 1. This info is from the VLA helpdesk:
 
-A user account at NRAO's facility in Socorro, NM has been created per your request. The account name is nm-6571 and is active until 2021-03-31. The NRAO resource use policy is here:
-https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Finfo.nrao.edu%2Fcomputing%2Fguide%2Fcluster-processing&amp;data=04%7C01%7Crichard.cosentino%40nasa.gov%7Ce265e4aa538840d0fe7208d896dcff13%7C7005d45845be48ae8140d43da96dd17b%7C0%7C0%7C637425223205216200%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C1000&amp;sdata=E9wd2%2BjvN8fzFLhYVsSqDIDZQshtfzRWceWuH3Gq8%2Fo%3D&amp;reserved=0
+A user account at NRAO's facility in Socorro, NM has been created per your request. The account name is nm-6571 and is active until 2021-03-31. The NRAO resource use policy is here: https://info.nrao.edu/computing/guide/cluster-processing 
 
 You and anyone else on your project are welcome to use NRAO's computing resources for the analysis. I have created a temporary, secure account for you and you should receive an automatic email with your account information shortly. This account uses a unique username and password for each user. The password is the same as your my.nrao.edu password and it will not change unless you change it. 
 
