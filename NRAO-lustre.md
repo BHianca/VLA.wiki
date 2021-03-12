@@ -32,3 +32,24 @@ We can start the vncserver now that we are in our own dedicated node where we wi
 ![fig47](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide47.png)
 
 You will need to manually kill the vnc server process to free the port with vncserver -kill :2, it is important to do this so the port assignments dont increase indefinitely. 
+
+5. Here is text to upload into a terminal to copy and paste quickly. Just edit to your account and server port.
+
+ssh nm-6571@ssh.aoc.nrao.edu
+
+ssh nmpost-master
+nodescheduler --request 14 1
+qstat -n1u nm-6571
+
+Then exit the master node. Access your node indicated here.
+![fig59](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide59.png)
+
+ssh nmpost051
+vncserver :2
+
+New tab to open and access.
+
+rcosenti$ ssh -L 5902:nmpost051:5902 nm-6571@ssh.aoc.nrao.edu
+
+
+
