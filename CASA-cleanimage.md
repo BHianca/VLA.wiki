@@ -23,4 +23,4 @@
 
 ![fig57](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide57.png)
 
-![fig59](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide59.png)
+![fig58](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide58.png)
