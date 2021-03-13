@@ -16,3 +16,11 @@
 ![fig53](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide53.png)
 
 ![fig54](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide54.png)
+
+![fig55](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide55.png)
+
+![fig56](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide56.png)
+
+![fig57](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide57.png)
+
+![fig59](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide59.png)
