@@ -25,4 +25,5 @@
 
 ![fig57](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide57.png)
 
+8. Here is what cleaning a dirty image looks like when finished. The same power color scaling was used but note how the artifacts are no longer visible.
 ![fig58](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide58.png)
