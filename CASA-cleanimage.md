@@ -15,6 +15,7 @@
 
 ![fig53](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide53.png)
 
+6. Do this for all of the sources in your FOV. Then export the regions as a file.
 ![fig54](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide54.png)
 
 ![fig55](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide55.png)
