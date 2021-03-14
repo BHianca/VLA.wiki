@@ -18,6 +18,7 @@
 6. Do this for all of the sources in your FOV. Then export the regions as a file.
 ![fig54](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide54.png)
 
+7. Now tget tclean() from before and add some options. We are going to increase the iterations to 100000. We are also going to reference the region file we made and set a noise floor for cleaning. 
 ![fig55](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide55.png)
 
 ![fig56](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide56.png)
