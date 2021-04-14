@@ -18,6 +18,8 @@ Please let us know if you have any problems or questions regarding this new acco
 A lot of this information in more general forms is found here https://info.nrao.edu/computing/guide/cluster-processing/appendix/accessing-the-nmpost-cluster-with-vnc
 
 2. In order to log in, you need to access a terminal to ssh into the cluster and acquire a node.
+
+commands: 
 ssh nmpost-master
 
 ![fig43](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide43.png)
