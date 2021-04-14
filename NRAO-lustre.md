@@ -22,6 +22,8 @@ A lot of this information in more general forms is found here https://info.nrao.
 commands: 
 ssh nmpost-master
 nodescheduler --request 7 1
+***
+
 
 ![fig43](https://github.com/BHianca/VLA/blob/main/wiki-files/Slide43.png)
 
