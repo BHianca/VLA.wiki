@@ -19,9 +19,10 @@ A lot of this information in more general forms is found here https://info.nrao.
 
 2. In order to log in, you need to access a terminal to ssh into the cluster and acquire a node.
 
+***
 commands: 
-ssh nmpost-master
-nodescheduler --request 7 1
+* ssh nmpost-master
+* nodescheduler --request 7 1
 ***
 
 
