@@ -24,6 +24,8 @@ commands:
 * ssh nmpost-master
 * nodescheduler --request 7 1
 * qstat -n1u nm-6571
+* vncserver :2
+* ssh -L 5902:nmpost046:5902 nm-6571@ssh.aoc.nrao.edu
 ***
 
 
